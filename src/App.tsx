@@ -1,6 +1,7 @@
 import { StateEffectPanell } from "./components/level1/StateEffectPanell";
 import { ChameleonButton } from "./components/level2/ChameleonButton";
 import { InteractiveSquare } from "./components/level2/InteractiveSquare";
+import { InteractiveClickList } from "./components/level3/InteractiveClickList";
 
 export function App() {
   return (
@@ -21,6 +22,10 @@ export function App() {
         <section className="grid gap-6 md:grid-cols-2">
           <ChameleonButton />
           <InteractiveSquare />
+        </section>
+        {/* Nivel 3: Recorrer datos para representar listas interactivas */}
+        <section className="grid gap-6 md:grid-cols-3">
+          <InteractiveClickList />
         </section>
       </div>
     </main>
