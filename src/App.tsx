@@ -3,6 +3,7 @@ import { ChameleonButton } from "./components/level2/ChameleonButton";
 import { InteractiveSquare } from "./components/level2/InteractiveSquare";
 import { InteractiveClickList } from "./components/level3/InteractiveClickList";
 import { ScaleHoverList } from "./components/level3/ScaleHoverList";
+import { ZoomButtonList } from "./components/level3/ZoomButtonList";
 
 export function App() {
   return (
@@ -28,6 +29,7 @@ export function App() {
         <section className="grid gap-6 md:grid-cols-3">
           <InteractiveClickList />
           <ScaleHoverList />
+          <ZoomButtonList />
         </section>
       </div>
     </main>

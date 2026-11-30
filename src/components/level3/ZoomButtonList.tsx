@@ -3,6 +3,7 @@ import { ZOOM_STEPS } from "../../data/mockLists";
 
 export const ZoomButtonList = () => {
   const [zoom, setZoom] = useState<boolean>(false);
+  const handleZoom = () => setZoom((prev) => !prev);
   return (
     <div className="rounded-xl border border-slate-700 bg-slate-800/60 p-5">
       <div className="mb-4 flex items-center justify-between gap-2">
@@ -11,7 +12,7 @@ export const ZoomButtonList = () => {
         </h3>
         {/* Cada clic invierte la escala actual */}
         <button
-          onClick={() => setZoom((prev) => !prev)}
+          onClick={handleZoom}
           className="rounded-lg bg-emerald-500 px-3 text-xs font-bold text-slate-950 transition hover:bg-emerald-400"
         >
           {zoom ? "Reducir Tamaño" : "Aumentar Tamaño"}
